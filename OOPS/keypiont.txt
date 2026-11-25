@@ -7,7 +7,8 @@ Syntax for access global elements in Class -:
 Return type ClassName :: functionname(parameters) {
     
 }
-
+*-> value at address or indirectiong
+& -> address of 
 -----------------------------------------------
 Destructor type 
 
@@ -15,3 +16,48 @@ Implicit Destructor //by default
 User- Defined Destructor
 Virtual Destructor                        //Will be Discuss in Polymorphism
 Pure Virtual Destructor                   // Will be discuss in ||
+--------------------------------------------------
+Operator Overloading : must be a member funtion (no arguemnts for unary operator & one argument for binary) or friend function (one arguemnts for unary operator & two argument for binary)
+
+Not valid for : 
+size of 
+?:
+scope resolution
+member access operator
+
+syntax : return-type class-name :: operator op(arguments) {
+    body
+}
+
+
+
+---------------------------------------------------
+Inheritance
+class child: visibility-mode  parent-class-name{
+}
+
+syntax : class derived-class-name: visibility-mode  base-class-name{         //if visibilitymode is not given then child class inherit parent as private.
+    ....................
+    ....................
+    ....................
+}
+
+
+
+
+--------------------------------------------
+Nested Class
+
+class Outer {
+    public:
+    class Inner{
+        public : 
+        void display() {
+            .........
+        }
+    };
+};
+
+
+
+creation of obj :   Outer::Inner obj
