@@ -43,7 +43,9 @@ syntax : class derived-class-name: visibility-mode  base-class-name{         //i
 }
 
 
-
+className :: defaultconstructor() : paramatraziedconstructors(int , int) {
+    cout << "Deafult constrcutor is called" << endl;
+}
 
 --------------------------------------------
 Nested Class

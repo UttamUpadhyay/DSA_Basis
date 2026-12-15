@@ -29,6 +29,6 @@ Example Example :: sum(Example E1) {
 int main() {
     Example E1(10, 20), E2(30, 40);
     Example E3 = E1.sum(E2);
-    E4.display();
+    
     E3.display();
 }

@@ -22,10 +22,10 @@ Example Example :: operator++(int) {
 }
 int main() {
     Example E1(10);
-    cout << "Before Pre Increment: ";
+    cout << "Before Post Increment: ";
     E1.display();
 
     Example E3 = E1++;
-    cout << "After Pre Increment: ";
+    cout << "After Post Increment: ";
     E3.display();
 }
